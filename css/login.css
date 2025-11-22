@@ -1,0 +1,51 @@
+.login-form{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #000;
+    justify-content: center;
+}
+
+.login_header{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.login_header img{
+    width: 100px;
+}
+
+.login_header h1{
+    color: #fff;
+}
+
+.login_input{
+    border: 2px solid #333;
+    border-radius: 6px;
+    color: #333;
+    margin-bottom: 15px;
+    padding: 10px;
+    outline: none;
+    width: 100%;
+    max-width: 300px;
+}
+
+.button_play{
+    background-color: green;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+    padding: 15px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.button_play:disabled{
+    background-color: #333;
+    border-radius: 6px;
+    cursor: auto;
+}
